@@ -1,5 +1,7 @@
 # Retail Point of Sale
 
+[العربية](README.ar.md) · English edition
+
 <!-- DS9-discovery -->
 **Retail point of sale (POS) system in C# — source code, local demo and automated tests.**
 
