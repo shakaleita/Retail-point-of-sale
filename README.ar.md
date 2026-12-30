@@ -2,6 +2,10 @@
 
 # نقاط البيع بالتجزئة
 
+
+![مخطط آلية عمل Retail POS](docs/portfolio-cover.svg)
+
+
 **الحلول الرقمية 9 | مختبر هندسة البرمجيات**
 
 [النسخة الإنجليزية](README.md) · [تحميل المشروع](https://github.com/shakaleita/Retail-point-of-sale/archive/refs/heads/main.zip) · [نتائج الاختبارات](https://github.com/shakaleita/Retail-point-of-sale/actions)
