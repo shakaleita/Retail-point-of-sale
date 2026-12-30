@@ -1,5 +1,11 @@
 # Retail Point of Sale
 
+<!-- DS9-discovery -->
+**Retail point of sale (POS) system in C# — source code, local demo and automated tests.**
+
+Retail inventory, stock-aware checkout, sale references and duplicate-request protection; no live payment gateway. Includes a browser workspace, terminal mode and guided engineering tour. A focused learning and portfolio project, not a production management system.
+<!-- /DS9-discovery -->
+
 <!-- DS9-tour-intro -->
 **A repeated checkout reference must not silently create another sale.**
 
